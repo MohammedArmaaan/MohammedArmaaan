@@ -1,16 +1,21 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d1c,100:ff9b54&height=220&section=header&text=Mohammed%20Armaan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Ahmedabad%2C%20India&descAlignY=60&descSize=17" alt="Animated orange portfolio banner" width="100%" />
 
-  <img src="./9d34aa51-e6c3-4be4-a6b1-ca36259ffda5.png" alt="Mohammed Armaan monogram logo" width="112" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d1c,100:ff9b54&height=220&section=header&text=Mohammed%20Armaan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Ahmedabad%2C%20India&descAlignY=60&descSize=17"
+       alt="Animated orange portfolio banner"
+       width="100%" />
+  <img src="./github-profile-1.jpg"
+       alt="Mohammed Armaan profile illustration"
+       width="100%" />
 
   <br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1100&color=FF4D1C&center=true&vCenter=true&width=560&lines=Building+thoughtful+web+experiences;Laravel+%26+React+Full-Stack+Developer;Turning+ideas+into+delightful+digital+products" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1100&color=FF4D1C&center=true&vCenter=true&width=560&lines=Building+thoughtful+web+experiences;Laravel+%26+React+Full-Stack+Developer;Turning+ideas+into+delightful+digital+products"
+       alt="Animated introduction" />
 
   <p>
     <a href="https://mohammed-armaan-dhakkanji.vercel.app/"><strong>Explore my portfolio ↗</strong></a>
     &nbsp;·&nbsp;
-    <a href="mailto:armaan0243@gmail.com"><strong>Let's connect</strong></a>
+    <a href="mailto:armaandhakkanji@gmail.com"><strong>Let's connect</strong></a>
   </p>
 
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -93,7 +98,7 @@ src/
 
 Have a project in mind, want to collaborate, or just want to chat about web development? I'd love to hear from you.
 
-- **Email:** [armaan0243@gmail.com](mailto:armaan0243@gmail.com)
+- **Email:** [armaandhakkanji@gmail.com](mailto:armaandhakkanji@gmail.com)
 - **GitHub:** [@MohammedArmaaan](https://github.com/MohammedArmaaan)
 - **Portfolio:** [mohammed-armaan-dhakkanji.vercel.app](https://mohammed-armaan-dhakkanji.vercel.app/)
 
