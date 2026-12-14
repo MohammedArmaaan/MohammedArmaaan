@@ -1,10 +1,7 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d1c,100:ff9b54&height=220&section=header&text=Mohammed%20Armaan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Ahmedabad%2C%20India&descAlignY=60&descSize=17"
-       alt="Animated orange portfolio banner"
-       width="100%" />
-  <img src="./github-profile-1.jpg"
-       alt="Mohammed Armaan profile illustration"
+  <img src="./github-header.svg"
+       alt="Mohammed Armaan, Full-Stack Web Developer in Ahmedabad, India"
        width="100%" />
 
   <br />
